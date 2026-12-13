@@ -64,8 +64,8 @@ export const TREATMENTS = [
     image:treatmentimplantslider.src,
     duration: "Multi-visit",
     durationHi: "मल्टी-विजिट",
-    price: "₹18,000 onwards",
-    priceHi: "₹18,000 से शुरू",
+    price: "₹20,000 onwards",
+    priceHi: "₹20,000 से शुरू",
   },
   {
     slug: "clear-aligners-braces",
@@ -236,7 +236,7 @@ export default function TreatmentsPage() {
         <img
           src={treatmenthero.src}
           alt={tr(
-            "Dr. Nitu discussing a clear dental treatment plan with a patient",
+            "Dr. Sankalp discussing a clear dental treatment plan with a patient",
             "मरीज के साथ स्पष्ट डेंटल उपचार योजना पर चर्चा करतीं डॉ. नीतू"
           )}
           className="absolute inset-0 w-full h-full object-cover object-center"
@@ -379,7 +379,7 @@ export default function TreatmentsPage() {
               <img
                 src={personalconsultation.src}
                 alt={tr(
-                  "Dr. Nitu explaining a digital dental scan to a patient",
+                  "Dr. Sankalp explaining a digital dental scan to a patient",
                   "मरीज को डिजिटल डेंटल स्कैन समझातीं डॉ. नीतू"
                 )}
                 className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
@@ -467,7 +467,7 @@ export default function TreatmentsPage() {
             <img
               src={explainedcare.src}
               alt={tr(
-                "Dr. Nitu showing clear options on a tooth model",
+                "Dr. Sankalp showing clear options on a tooth model",
                 "टूथ मॉडल पर स्पष्ट विकल्प दिखातीं डॉ. नीतू"
               )}
               className="w-full h-full object-cover"
@@ -514,7 +514,7 @@ export default function TreatmentsPage() {
                 Icon: Stethoscope,
                 title: tr("Explain & choose", "स्पष्ट जानकारी और सही चयन"),
                 copy: tr(
-                  "Dr. Nitu talks you through the diagnosis and presents balanced, transparent treatment routes.",
+                  "Dr. Sankalp talks you through the diagnosis and presents balanced, transparent treatment routes.",
                   "डॉ. नीतू आपको जांच के परिणाम समझाती हैं और संतुलित व पारदर्शी उपचार विकल्प प्रस्तुत करती हैं।"
                 ),
               },

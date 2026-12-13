@@ -250,7 +250,7 @@ export default function ClinicScheduleManager({
             className="w-4 h-4 rounded border-slate-300 text-blue-600 focus:ring-blue-500"
           />
           <label htmlFor="emergencyOverride" className="text-xs font-bold text-slate-800">
-            Allow Emergency Override (Dr. Nitu can accept emergency consultations even on closed dates or weekly offs)
+            Allow Emergency Override (Dr. Sankalp can accept emergency consultations even on closed dates or weekly offs)
           </label>
         </div>
       </div>

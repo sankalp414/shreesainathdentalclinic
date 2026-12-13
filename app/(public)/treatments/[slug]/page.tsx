@@ -243,7 +243,7 @@ function getTreatmentsMap(tr: <T>(en: T, hi: T) => T): Record<string, TreatmentD
         "रूट कैनाल उपचार दांत की जड़ के पल्प चैंबर की गहराई से बैक्टीरियल संक्रमण को खत्म करता है, दोबारा संक्रमण को रोकता है, और आपके प्राकृतिक दांत को निकलने से बचाता है।"
       ),
       details: tr(
-        "Dr. Nitu Rajpoot uses high-precision electronic apex locators, nickel-titanium rotary files, and 3D warm vertical gutta-percha obturation to ensure a completely comfortable, single or double-visit pain-free recovery.",
+        "Dr. Sankalp Sharma uses high-precision electronic apex locators, nickel-titanium rotary files, and 3D warm vertical gutta-percha obturation to ensure a completely comfortable, single or double-visit pain-free recovery.",
         "डॉ. नीतू राजपूत एक आरामदायक और दर्दरहित रिकवरी सुनिश्चित करने के लिए उच्च-सटीकता वाले इलेक्ट्रॉनिक एपेक्स लोकेटर, निकल-टाइटेनियम रोटरी फाइलों और 3D गट्टा-पर्चा तकनीक का उपयोग करती हैं।"
       ),
       image: rct.src,
@@ -342,7 +342,7 @@ function getTreatmentsMap(tr: <T>(en: T, hi: T) => T): Record<string, TreatmentD
         "डेंटल इम्प्लांट्स गायब दांतों को बदलने के लिए सबसे उत्तम विकल्प हैं। वे प्राकृतिक दांतों की तरह दिखते, महसूस होते और काम करते हैं, जिससे जबड़े की हड्डी मजबूत रहती है।"
       ),
       details: tr(
-        "Utilizing 3D CBCT guided surgical stents, Dr. Nitu Rajpoot positions German titanium posts into the jawbone with sub-millimeter precision, achieving permanent osseointegration and natural gum emergence.",
+        "Utilizing 3D CBCT guided surgical stents, Dr. Sankalp Sharma positions German titanium posts into the jawbone with sub-millimeter precision, achieving permanent osseointegration and natural gum emergence.",
         "3D CBCT गाइडेड तकनीक का उपयोग करते हुए, डॉ. नीतू राजपूत अत्यधिक सटीकता के साथ जबड़े की हड्डी में टाइटेनियम इम्प्लांट स्थापित करती हैं, जिससे स्थायी मजबूती मिलती है।"
       ),
       image: implant.src,
@@ -526,7 +526,7 @@ function getTreatmentsMap(tr: <T>(en: T, hi: T) => T): Record<string, TreatmentD
         "केवल एक क्लिनिकल सेशन में अपनी प्राकृतिक चमकदार मुस्कान वापस पाएं। हमारी लेजर व्हाइटनिंग बिना इनेमल को नुकसान पहुंचाए कॉफी, चाय और उम्र बढ़ने के जिद्दी दागों को सुरक्षित रूप से हटाती है।"
       ),
       details: tr(
-        "Dr. Nitu Rajpoot applies a pH-neutral hydrogen peroxide gel activated by a cold diode laser wavelength, sealing dentinal tubules with remineralizing fluoride to eliminate post-op sensitivity.",
+        "Dr. Sankalp Sharma applies a pH-neutral hydrogen peroxide gel activated by a cold diode laser wavelength, sealing dentinal tubules with remineralizing fluoride to eliminate post-op sensitivity.",
         "डॉ. नीतू राजपूत कोल्ड डायोड लेजर द्वारा सक्रिय pH-न्यूट्रल जेल का उपयोग करती हैं, और उपचार के बाद झनझनाहट को रोकने के लिए फ्लोराइड सुरक्षा प्रदान करती हैं।"
       ),
       image: white.src,
@@ -692,7 +692,7 @@ function getTreatmentsMap(tr: <T>(en: T, hi: T) => T): Record<string, TreatmentD
         "स्वच्छ और तनाव-मुक्त देखभाल में फंसी हुई या दर्दनाक अक्ल दाढ़ को बिना कष्ट के सुरक्षित रूप से निकालना।"
       ),
       description: tr(
-        "Relieve wisdom tooth swelling, impaction pain, and crowding. Dr. Nitu Rajpoot uses minimally invasive piezosurgical sectioning and computer-assisted local anesthesia for swift, painless recovery.",
+        "Relieve wisdom tooth swelling, impaction pain, and crowding. Dr. Sankalp Sharma uses minimally invasive piezosurgical sectioning and computer-assisted local anesthesia for swift, painless recovery.",
         "अक्ल दाढ़ की सूजन और दर्द से राहत पाएं। डॉ. नीतू राजपूत त्वरित और दर्दरहित रिकवरी के लिए मिनिमली इनवेसिव तकनीक और लोकल एनेस्थीसिया का उपयोग करती हैं।"
       ),
       details: tr(
@@ -871,7 +871,7 @@ function getTreatmentsMap(tr: <T>(en: T, hi: T) => T): Record<string, TreatmentD
       patientImage:
         "https://images.unsplash.com/photo-1606811841689-23dfddce3e95?auto=format&fit=crop&q=80&w=800",
       duration: tr("30 Mins", "30 मिनट"),
-      price: tr("₹1,000 onwards", "₹1,000 से शुरू"),
+      price: tr("₹1,500 onwards", "₹1,500 से शुरू"),
       procedureVideo: "/images/dental_implant_procedure.mp4",
       procedureGif: "/images/dental_implant_procedure.gif",
       successMetric: {
@@ -948,7 +948,7 @@ function getTreatmentsMap(tr: <T>(en: T, hi: T) => T): Record<string, TreatmentD
         "उन्नत डायोड लेजर थेरेपी बिना ब्लेड या टांके के मसूड़ों की पुरानी बीमारी और गमी स्माइल का इलाज करती है। लेजर ऊर्जा संक्रमित बैक्टीरिया को नष्ट करती है और मसूड़ों को स्वस्थ बनाती है।"
       ),
       details: tr(
-        "Dr. Nitu Rajpoot uses precise diode laser wavelengths that instantly cauterize capillary vessels, ensuring a completely bloodless, comfortable procedure with rapid tissue healing.",
+        "Dr. Sankalp Sharma uses precise diode laser wavelengths that instantly cauterize capillary vessels, ensuring a completely bloodless, comfortable procedure with rapid tissue healing.",
         "डॉ. नीतू राजपूत सटीक डायोड लेजर तकनीक का उपयोग करती हैं जो बिना रक्तस्राव के एक आरामदायक प्रक्रिया और त्वरित रिकवरी सुनिश्चित करती है।"
       ),
       image: laser.src,
@@ -1032,7 +1032,7 @@ function getTreatmentsMap(tr: <T>(en: T, hi: T) => T): Record<string, TreatmentD
         "अदृश्य और मजबूत दांत रेस्टोरेशन जो सीधे आपके प्राकृतिक इनेमल और डेंटिन से जुड़ते हैं। पुरानी काली मेटल फिलिंग को सुरक्षित और दांतों के रंग के कम्पोजिट से बदलें।"
       ),
       details: tr(
-        "Dr. Nitu Rajpoot sculpts multi-shade hybrid composite material layer-by-layer, matching natural tooth cusps, grooves, and translucency for an indistinguishable restoration.",
+        "Dr. Sankalp Sharma sculpts multi-shade hybrid composite material layer-by-layer, matching natural tooth cusps, grooves, and translucency for an indistinguishable restoration.",
         "डॉ. नीतू राजपूत प्राकृतिक दांतों के रंग और बनावट से मेल खाते हुए परत-दर-परत हाइब्रिड कम्पोजिट मटेरियल से दांत को संवारती हैं।"
       ),
       image: composite.src,
@@ -1116,7 +1116,7 @@ function getTreatmentsMap(tr: <T>(en: T, hi: T) => T): Record<string, TreatmentD
         "हम सभी उम्र के बच्चों के लिए सुखद और खुशहाल डेंटल अनुभव बनाते हैं। प्रिवेंटिव सीलेंट से लेकर दर्दरहित कैविटी देखभाल तक, हमारे बाल दंत प्रोटोकॉल बच्चों के डर को दूर करते हैं।"
       ),
       details: tr(
-        "Dr. Nitu Rajpoot uses a 'Tell-Show-Do' approach, child-friendly explanations, and gentle topical strawberry gels to make every visit joyful and positive.",
+        "Dr. Sankalp Sharma uses a 'Tell-Show-Do' approach, child-friendly explanations, and gentle topical strawberry gels to make every visit joyful and positive.",
         "डॉ. नीतू राजपूत हर विजिट को आनंददायक और सकारात्मक बनाने के लिए 'टेल-शो-डू' दृष्टिकोण और बच्चों के अनुकूल सरल भाषा का उपयोग करती हैं।"
       ),
       image: pediatric.src,

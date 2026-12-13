@@ -43,7 +43,7 @@ export async function POST(req: Request) {
         message:
           action === "CHECK_OUT"
             ? "Thank you for visiting Shree Sainath Dental Clinic! Your check-out is complete."
-            : "You are checked in! Dr. Nitu Rajpoot has been notified of your arrival.",
+            : "You are checked in! Dr. Sankalp Sharma has been notified of your arrival.",
         slotTime: (matchedApt as any).appointmentTime || "Today's Slot",
         tokenNumber: `SSD-${String(matchedApt.id).slice(-3).toUpperCase()}`,
       });

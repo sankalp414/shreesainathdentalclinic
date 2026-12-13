@@ -116,7 +116,7 @@ export async function getDateAvailabilityDetails(
   let closureMessage: string | null = null;
   if (isVideoGloballyDisabled) {
     closureMessage =
-      "Online Video Consultations are currently disabled by Dr. Nitu. Please switch to In-Clinic Consultation.";
+      "Online Video Consultations are currently disabled by Dr. Sankalp. Please switch to In-Clinic Consultation.";
   } else if (isClosedByDate) {
     closureMessage =
       closedEntry?.scope === "IN_CLINIC_ONLY"
@@ -370,9 +370,9 @@ export async function createAppointment(formData: {
       const [newDoc] = await db
         .insert(users)
         .values({
-          clerkId: "doc_default_Nitu",
+          clerkId: "doc_default_Sankalp",
           email: "dr.ananya@shreesainathdental.com",
-          fullName: "Dr. Nitu Rajpoot, MDS",
+          fullName: "Dr. Sankalp Sharma, MDS",
           role: "DOCTOR",
         } as any)
         .returning();
@@ -392,9 +392,9 @@ export async function createAppointment(formData: {
           userId: doctorUser.id,
         };
 
-        if ("doctorCode" in docCols) docPayload.doctorCode = "DOC-Nitu-01";
-        if ("fullName" in docCols) docPayload.fullName = "Dr. Nitu Rajpoot, BDS";
-        if ("name" in docCols) docPayload.name = "Dr. Nitu Rajpoot, BDS";
+        if ("doctorCode" in docCols) docPayload.doctorCode = "DOC-Sankalp-01";
+        if ("fullName" in docCols) docPayload.fullName = "Dr. Sankalp Sharma, BDS";
+        if ("name" in docCols) docPayload.name = "Dr. Sankalp Sharma, BDS";
         if ("email" in docCols) docPayload.email = "dr.ananya@shreesainathdental.com";
         if ("phone" in docCols) docPayload.phone = "+916261474753";
         if ("registrationNumber" in docCols) docPayload.registrationNumber = "DCI-MH-48291";

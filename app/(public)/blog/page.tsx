@@ -73,7 +73,7 @@ async function BlogDirectoryContent() {
           {/* Editorial Subcopy */}
           <p className="mt-6 max-w-xl text-base sm:text-lg text-white/85 leading-relaxed font-light font-sans">
             {tr(
-              "Honest, practical notes from Dr. Nitu Rajpoot, BDS to help you make confident decisions about your dental health.",
+              "Honest, practical notes from Dr. Sankalp Sharma, BDS to help you make confident decisions about your dental health.",
               "आपके दंत स्वास्थ्य के बारे में सही और आत्मविश्वासपूर्ण निर्णय लेने में मदद के लिए डॉ. नीतू राजपूत, बीडीएस के व्यावहारिक लेख।"
             )}
           </p>
@@ -131,7 +131,7 @@ async function BlogDirectoryContent() {
 
             <div className="flex flex-col justify-center p-8 sm:p-12 lg:p-14 space-y-5">
               <p className="text-xs font-bold uppercase tracking-widest text-[#eb6a4c]">
-                {tr("From Dr. Nitu", "डॉ. नीतू की कलम से")}
+                {tr("From Dr. Sankalp", "डॉ. नीतू की कलम से")}
               </p>
               <h3 className="font-serif text-3xl sm:text-4xl text-white leading-tight font-normal">
                 {cleanMarkdownText(featuredBlog.title)}
@@ -162,13 +162,13 @@ async function BlogDirectoryContent() {
             <div className="relative min-h-[22rem] overflow-hidden bg-[#164e4e]">
               <img
                 src="https://images.unsplash.com/photo-1594824813589-322131920786?auto=format&fit=crop&w=1200&q=80"
-                alt={tr("Dr. Nitu Rajpoot", "डॉ. नीतू राजपूत")}
+                alt={tr("Dr. Sankalp Sharma", "डॉ. नीतू राजपूत")}
                 className="h-full w-full object-cover object-top"
               />
             </div>
             <div className="flex flex-col justify-center p-8 sm:p-12 space-y-5">
               <p className="text-xs font-bold uppercase tracking-widest text-[#eb6a4c]">
-                {tr("From Dr. Nitu", "डॉ. नीतू की कलम से")}
+                {tr("From Dr. Sankalp", "डॉ. नीतू की कलम से")}
               </p>
               <h3 className="font-serif text-3xl sm:text-4xl text-white leading-tight font-normal">
                 {tr(
@@ -273,7 +273,7 @@ async function BlogDirectoryContent() {
             <div className="lg:col-span-6 relative aspect-square sm:aspect-[4/3] lg:aspect-square overflow-hidden rounded-3xl bg-stone-100 shadow-lg">
               <img
                 src={explainedcare.src}
-                alt={tr("Dr. Nitu explaining a dental model to a patient", "मरीज को डेंटल मॉडल समझातीं डॉ. नीतू")}
+                alt={tr("Dr. Sankalp explaining a dental model to a patient", "मरीज को डेंटल मॉडल समझातीं डॉ. नीतू")}
                 className="h-full w-full object-cover hover:scale-105 transition duration-700 ease-out"
               />
             </div>
@@ -309,7 +309,7 @@ async function BlogDirectoryContent() {
                   href="/patient/book-appointment?type=IN_CLINIC"
                   className="inline-flex items-center gap-2 rounded-full bg-[#0c2a2a] px-7 py-3.5 text-xs font-bold text-white hover:bg-[#164e4e] transition-colors shadow-md"
                 >
-                  {tr("Ask Dr. Nitu", "डॉ. नीतू से पूछें")} <ArrowRight className="size-3.5" />
+                  {tr("Ask Dr. Sankalp", "डॉ. नीतू से पूछें")} <ArrowRight className="size-3.5" />
                 </Link>
               </div>
             </div>
@@ -378,7 +378,7 @@ async function BlogDirectoryContent() {
         </div>
       </section>
 
-      {/* 6. ASK DR. Nitu / HAVE A QUESTION SECTION */}
+      {/* 6. ASK DR. Sankalp / HAVE A QUESTION SECTION */}
       <section className="bg-white py-16 sm:py-20 border-b border-[#e7e5df]">
         <div className="max-w-3xl mx-auto px-4 sm:px-6 text-center space-y-4">
           <p className="text-xs font-bold uppercase tracking-widest text-[#eb6a4c]">
@@ -389,7 +389,7 @@ async function BlogDirectoryContent() {
           </h2>
           <p className="text-xs sm:text-sm text-stone-600 max-w-xl mx-auto leading-relaxed font-light">
             {tr(
-              "Tell Dr. Nitu what you would like explained next. The most common patient questions become future journal notes and video discussions.",
+              "Tell Dr. Sankalp what you would like explained next. The most common patient questions become future journal notes and video discussions.",
               "डॉ. नीतू को बताएं कि आप अगला लेख किस विषय पर पढ़ना चाहेंगे। मरीजों के सबसे सामान्य सवाल भविष्य के लेखों और वीडियो चर्चाओं का हिस्सा बनते हैं।"
             )}
           </p>

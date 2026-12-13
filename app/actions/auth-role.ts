@@ -65,7 +65,7 @@ export async function getCurrentUserRole(): Promise<{
         email,
         fullName:
           `${clerkUser.firstName ?? ""} ${clerkUser.lastName ?? ""}`.trim() ||
-          (resolvedRole === "DOCTOR" ? "Dr. Nitu Rajpoot, BDS" : "Patient"),
+          (resolvedRole === "DOCTOR" ? "Dr. Sankalp Sharma, BDS" : "Patient"),
         role: resolvedRole,
       } as any);
     } else if (dbUser && resolvedRole === "DOCTOR" && dbUser.role !== "DOCTOR") {

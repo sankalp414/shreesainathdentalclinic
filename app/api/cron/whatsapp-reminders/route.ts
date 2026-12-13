@@ -49,7 +49,7 @@ export async function GET(request: Request) {
       const phone = (apt.patientPhone || "").replace(/\D/g, "");
       if (!phone) continue;
 
-      const messageText = `Reminder: Your dental appointment at Shree Sainath Dental Clinic with Dr. Nitu Rajpoot is tomorrow at ${apt.startTime}. ${
+      const messageText = `Reminder: Your dental appointment at Shree Sainath Dental Clinic with Dr. Sankalp Sharma is tomorrow at ${apt.startTime}. ${
         apt.meetLink ? `Google Meet Link: ${apt.meetLink}` : "Please arrive 10 mins early."
       }`;
 

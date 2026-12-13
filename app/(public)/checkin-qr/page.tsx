@@ -90,7 +90,7 @@ export default function QRCheckInPage() {
           </h1>
           <p className="text-sm sm:text-base text-stone-600">
             Arrived at Shree Sainath Dental Clinic? Check in below to notify Dr.
-            Nitu Rajpoot’s console immediately without waiting at the desk.
+            Sankalp Sharma’s console immediately without waiting at the desk.
           </p>
         </div>
 
@@ -258,7 +258,7 @@ export default function QRCheckInPage() {
 
             <div className="rounded-2xl bg-[#fbfaf6] p-4 border border-stone-200 text-xs text-stone-600 space-y-1">
               <p className="font-semibold text-[#0c2a2a]">
-                Dr. Nitu Rajpoot, BDS
+                Dr. Sankalp Sharma, BDS
               </p>
               <p>Zero-Wait Digital Queue • Direct Consultation Room Entry</p>
             </div>

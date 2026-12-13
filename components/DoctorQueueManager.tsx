@@ -44,7 +44,7 @@ export default function DoctorQueueManager({
         <body>
           <div class="header">
             <div class="doctor">${tr("Shree Sainath Dental Clinic", "श्री साईनाथ डेंटल क्लिनिक")}</div>
-            <div class="sub">${tr("Dr. Nitu Rajpoot, BDS • Conservative Dentistry & Endodontics", "डॉ. नीतू राजपूत, बीडीएस • कंजर्वेटिव डेंटिस्ट्री और एंडोडोंटिक्स")}</div>
+            <div class="sub">${tr("Dr. Sankalp Sharma, BDS • Conservative Dentistry & Endodontics", "डॉ. नीतू राजपूत, बीडीएस • कंजर्वेटिव डेंटिस्ट्री और एंडोडोंटिक्स")}</div>
             <div class="sub">${tr("Booking Ref:", "बुकिंग संदर्भ:")} ${apt.bookingReference} | ${tr("Date:", "तारीख:")} ${new Date(apt.appointmentDate).toLocaleDateString("en-IN")}</div>
           </div>
           <div><strong>${tr("Patient Name:", "मरीज का नाम:")}</strong> ${apt.patientName || tr("Valued Patient", "सम्मानित मरीज")}</div>
@@ -52,7 +52,7 @@ export default function DoctorQueueManager({
           <div class="content">${apt.prescriptionNotes || tr("No specific prescription notes recorded.", "कोई विशेष प्रिस्क्रिप्शन नोट दर्ज नहीं किया गया है।")}</div>
           <br/><br/><br/>
           <div style="text-align: right;">
-            <strong>${tr("Dr. Nitu Rajpoot, BDS", "डॉ. नीतू राजपूत, बीडीएस")}</strong><br/>
+            <strong>${tr("Dr. Sankalp Sharma, BDS", "डॉ. नीतू राजपूत, बीडीएस")}</strong><br/>
             <span class="sub">${tr("Signature", "हस्ताक्षर")}</span>
           </div>
         </body>

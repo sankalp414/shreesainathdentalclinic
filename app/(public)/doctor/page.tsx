@@ -72,7 +72,7 @@ export default async function DoctorProfilePage() {
             <div className="overflow-hidden rounded-3xl bg-[#1b535d] shadow-2xl">
               <img
                 src={doctorImage.src}
-                alt="Dr. Nitu Rajpoot, BDS"
+                alt="Dr. Sankalp Sharma, BDS"
                 className="aspect-[4/5] w-full object-cover object-top"
               />
             </div>
@@ -104,12 +104,12 @@ export default async function DoctorProfilePage() {
             </div>
 
             <h1 className="font-serif text-4xl sm:text-6xl font-normal tracking-tight text-slate-900 leading-[1.05]">
-              {tr("Dr. Nitu Rajpoot, BDS", "डॉ. नीतू राजपूत, बीडीएस")}
+              {tr("Dr. Sankalp Sharma, BDS", "डॉ. नीतू राजपूत, बीडीएस")}
             </h1>
 
             <p className="text-base sm:text-lg leading-relaxed text-slate-600">
               {tr(
-                "At Shree Sainath Dental Clinic, every patient is treated personally by Dr. Nitu Rajpoot from the very first diagnosis to the final smile check. Her philosophy combines conservative tooth preservation with modern, painless clinical protocols.",
+                "At Shree Sainath Dental Clinic, every patient is treated personally by Dr. Sankalp Sharma from the very first diagnosis to the final smile check. Her philosophy combines conservative tooth preservation with modern, painless clinical protocols.",
                 "श्री साईनाथ डेंटल क्लिनिक में, पहले परामर्श से लेकर अंतिम उपचार तक हर मरीज की देखभाल स्वयं डॉ. नीतू राजपूत द्वारा की जाती है। उनका उद्देश्य प्राकृतिक दांतों को सुरक्षित रखते हुए आधुनिक और दर्दरहित इलाज प्रदान करना है।"
               )}
             </p>
@@ -144,7 +144,7 @@ export default async function DoctorProfilePage() {
                 <CalendarDays className="size-4" />
                 <span>
                   {tr(
-                    "Book Appointment with Dr. Nitu",
+                    "Book Appointment with Dr. Sankalp",
                     "डॉ. नीतू के साथ अपॉइंटमेंट बुक करें"
                   )}
                 </span>

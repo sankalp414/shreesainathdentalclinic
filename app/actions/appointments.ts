@@ -64,7 +64,7 @@ export async function bookDentalAppointment(data: {
     dbUser = createdUser;
   }
 
-  // 2. Resolve Dr. Nitu's Doctor User ID (or create a default Doctor record if none exists yet)
+  // 2. Resolve Dr. Sankalp's Doctor User ID (or create a default Doctor record if none exists yet)
   let [doctorUser] = await db
     .select()
     .from(users)

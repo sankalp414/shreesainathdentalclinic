@@ -8,7 +8,7 @@ export type Language = "en" | "hi";
 export const translations = {
   en: {
     clinicName: "Shree Sainath Dental Clinic",
-    doctorName: "Dr. Nitu Rajpoot, BDS",
+    doctorName: "Dr. Sankalp Sharma, BDS",
     city: "Bilaspur",
     nav: {
       home: "Home",
@@ -25,7 +25,7 @@ export const translations = {
     hero: {
       badge: "Shree Sainath Dental Clinic • Bilaspur",
       titleStart: "Comfortable, modern care with",
-      titleHighlight: "Dr. Nitu Rajpoot.",
+      titleHighlight: "Dr. Sankalp Sharma.",
       subtitle:
         "Thoughtful dentistry with one familiar doctor, one clear plan, and all the time you need. Backed by interactive 32-tooth odontogram charting and instant tele-dentistry.",
       bookCta: "Book a visit",
@@ -47,7 +47,7 @@ export const translations = {
     },
     footer: {
       tagline:
-        "Ethical, gentle, single-doctor family dentistry in Bilaspur led by Dr. Nitu Rajpoot, BDS.",
+        "Ethical, gentle, single-doctor family dentistry in Bilaspur led by Dr. Sankalp Sharma, BDS.",
       quickLinks: "Quick Links",
       clinicHours: "Clinic Hours",
       hoursDetail: "Mon – Sat: 10:00 AM – 2:00 PM & 5:00 PM – 8:30 PM",

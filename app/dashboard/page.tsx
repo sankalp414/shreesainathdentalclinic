@@ -25,7 +25,7 @@ export default function DoctorDashboardPage() {
 async function DoctorDashboardContent() {
   const doctor = await requireRole("DOCTOR");
 
-  // Fetch today's appointments for Dr. Nitu Rajpoot
+  // Fetch today's appointments for Dr. Sankalp Sharma
   const todayStr = new Date().toISOString().split("T")[0];
   const todaysAppointments = await db
     .select()
@@ -43,7 +43,7 @@ async function DoctorDashboardContent() {
               Doctor & Clinic Portal
             </span>
             <h1 className="text-2xl sm:text-3xl font-bold text-brand-primary">
-              Dr. Nitu Rajpoot, BDS
+              Dr. Sankalp Sharma, BDS
             </h1>
             <p className="text-xs sm:text-sm text-brand-text/75">
               Shree Sainath Dental Clinic — Managing live queues, appointments, and digital records.

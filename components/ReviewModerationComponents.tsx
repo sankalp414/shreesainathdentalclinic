@@ -56,7 +56,7 @@ export function PatientCompletedAppointmentReviewPrompt({
       setComment("");
       setSubmittedMsg(
         tr(
-          "Thank you for your feedback! Your review has been sent to Dr. Nitu Rajpoot for verification and will appear on our public testimonials once approved.",
+          "Thank you for your feedback! Your review has been sent to Dr. Sankalp Sharma for verification and will appear on our public testimonials once approved.",
           "आपकी प्रतिक्रिया के लिए धन्यवाद! आपकी समीक्षा सत्यापन के लिए डॉ. नीतू राजपूत को भेज दी गई है और स्वीकृत होने के बाद हमारी वेबसाइट पर प्रदर्शित होगी।"
         )
       );
@@ -76,13 +76,13 @@ export function PatientCompletedAppointmentReviewPrompt({
           </span>
           <h2 className="text-xl sm:text-2xl font-extrabold mt-2">
             {tr(
-              "How was your dental consultation with Dr. Nitu Rajpoot?",
+              "How was your dental consultation with Dr. Sankalp Sharma?",
               "डॉ. नीतू राजपूत के साथ आपका डेंटल परामर्श कैसा रहा?"
             )}
           </h2>
           <p className="text-xs text-blue-100 mt-1">
             {tr(
-              "Your feedback goes to Dr. Nitu's dashboard first and helps other patients feel confident about pain-free dental care.",
+              "Your feedback goes to Dr. Sankalp's dashboard first and helps other patients feel confident about pain-free dental care.",
               "आपकी प्रतिक्रिया सबसे पहले डॉ. नीतू के डैशबोर्ड पर जाती है और अन्य मरीजों को दर्दरहित दंत देखभाल के प्रति आश्वस्त करने में मदद करती है।"
             )}
           </p>

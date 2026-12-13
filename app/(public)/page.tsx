@@ -93,7 +93,7 @@ export default async function HomePage() {
                     Principal Dental Surgeon
                   </span>
                   <h2 className="mt-1 text-xl font-bold text-brand-primary">
-                    Dr. Nitu Rajpoot, BDS
+                    Dr. Sankalp Sharma, BDS
                   </h2>
                   <p className="text-xs text-brand-text/75 mt-1">
                     {doctor?.qualifications ??

@@ -158,7 +158,7 @@
 //               <span>Doctor Command Center</span>
 //             </div>
 //             <h1 className="text-2xl sm:text-3xl font-extrabold tracking-tight">
-//               Dr. Nitu Rajpoot, BDS
+//               Dr. Sankalp Sharma, BDS
 //             </h1>
 //             <p className="text-xs text-blue-200/90">
 //               24-Hr Operating Schedule:{" "}

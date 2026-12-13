@@ -15,7 +15,7 @@ import {
 
 
 import familySmiling from "@/assets/images/family_smiling_hero_1788427831290.jpg"
-import doctorImage from "@/assets/images/doctorImage.jpeg"
+import doctorImage from "@/assets/images/dr_anupama_dentist_1787905310397.jpg"
 import patientComfort from "@/assets/images/patientcomfort.jpg"
 import familyBrushing from "@/assets/images/familybrushing.jpg"
 import dentalDetails from "@/assets/images/dentaldetails.jpg"
@@ -124,7 +124,7 @@ async function HomeContent() {
       badge: tr("Instant WhatsApp Link", "तुरंत व्हाट्सएप लिंक"),
       price: tr("₹300 Consultation", "₹300 परामर्श"),
       description: tr(
-        "Live consultation with Dr. Nitu Rajpoot, digital prescription, and X-ray review over Google Meet.",
+        "Live consultation with Dr. Sankalp Sharma, digital prescription, and X-ray review over Google Meet.",
         "गूगल मीट पर डॉ. नीतू राजपूत के साथ लाइव परामर्श, डिजिटल प्रिस्क्रिप्शन और एक्स-रे समीक्षा।"
       ),
     },
@@ -137,7 +137,7 @@ async function HomeContent() {
       treatmentType: tr("Single-Sitting Root Canal", "सिंगल-सिटिंग रूट कैनाल"),
       rating: 5,
       comment: tr(
-        "I never felt rushed. Every question was answered, and for the first time I understood my options. Dr. Nitu completed my molar root canal in one sitting without any pain at all.",
+        "I never felt rushed. Every question was answered, and for the first time I understood my options. Dr. Sankalp completed my molar root canal in one sitting without any pain at all.",
         "मुझे कभी जल्दबाजी महसूस नहीं हुई। मेरे हर सवाल का जवाब दिया गया, और डॉ. नीतू ने बिना किसी दर्द के एक ही सिटिंग में मेरा रूट कैनाल पूरा किया।"
       ),
     },
@@ -147,7 +147,7 @@ async function HomeContent() {
       treatmentType: tr("Video Consultation & Zirconia Crown", "वीडियो परामर्श और ज़िरकोनिया क्राउन"),
       rating: 5,
       comment: tr(
-        "Dr. Nitu remembered the details that mattered to me. The whole experience felt genuinely personal. Booked a video slot and immediately received the Google Meet link on WhatsApp.",
+        "Dr. Sankalp remembered the details that mattered to me. The whole experience felt genuinely personal. Booked a video slot and immediately received the Google Meet link on WhatsApp.",
         "डॉ. नीतू ने मेरी हर छोटी बात का ध्यान रखा। पूरा अनुभव बहुत व्यक्तिगत लगा। वीडियो स्लॉट बुक करते ही तुरंत व्हाट्सएप पर गूगल मीट लिंक मिल गया।"
       ),
     },
@@ -213,7 +213,7 @@ async function HomeContent() {
           <h1 className="mt-7 max-w-4xl font-['Instrument_Serif',serif] text-5xl sm:text-7xl lg:text-8xl font-normal tracking-tight text-white leading-[0.88] text-balance">
             {tr("Comfortable, modern care with", "आरामदायक और आधुनिक दंत चिकित्सा,")}{" "}
             <em className="italic font-normal text-[#d7f0ea]">
-              {tr("Dr. Nitu Rajpoot", "डॉ. नीतू राजपूत के साथ")}
+              {tr("Dr. Sankalp Sharma", "डॉ. नीतू राजपूत के साथ")}
             </em>
             .
           </h1>
@@ -288,7 +288,7 @@ async function HomeContent() {
                 {tr("One familiar doctor", "एक परिचित और अनुभवी डॉक्टर")}
               </p>
               <p className="mt-1 text-xs text-[#d7f0ea]/80">
-                {tr("See Dr. Nitu Rajpoot at every visit.", "हर विजिट पर डॉ. नीतू राजपूत से परामर्श पाएं।")}
+                {tr("See Dr. Sankalp Sharma at every visit.", "हर विजिट पर डॉ. नीतू राजपूत से परामर्श पाएं।")}
               </p>
             </div>
           </div>
@@ -338,7 +338,7 @@ async function HomeContent() {
           </div>
           <p className="text-sm sm:text-base leading-relaxed text-slate-600">
             {tr(
-              "There is no revolving door here. Dr. Nitu gets to know your dental history, your goals, and even the things that make dental visits uneasy—then shapes gentle care around you.",
+              "There is no revolving door here. Dr. Sankalp gets to know your dental history, your goals, and even the things that make dental visits uneasy—then shapes gentle care around you.",
               "यहाँ किसी तरह की जल्दबाजी नहीं होती। डॉ. नीतू आपके दंत इतिहास, आपकी जरूरतों और आपकी चिंताओं को ध्यान से समझती हैं—और फिर आपके अनुसार कोमल व सुरक्षित इलाज तय करती हैं।"
             )}
           </p>
@@ -403,7 +403,7 @@ async function HomeContent() {
                 <h2 className="font-['Instrument_Serif',serif] text-3xl sm:text-5xl font-normal text-white leading-tight">
                   {tr("Schedule today's visit with", "आज ही अपना अपॉइंटमेंट बुक करें")}{" "}
                   <em className="italic text-[#d7f0ea]">
-                    {tr("Dr. Nitu Rajpoot", "डॉ. नीतू राजपूत के साथ")}
+                    {tr("Dr. Sankalp Sharma", "डॉ. नीतू राजपूत के साथ")}
                   </em>
                 </h2>
 
@@ -498,7 +498,7 @@ async function HomeContent() {
             <figure className="group relative min-h-[22rem] md:min-h-[38rem] md:row-span-2 overflow-hidden rounded-2xl bg-[#1b535d] shadow-lg">
               <img
                 src={ASSETS.comfortCare}
-                alt={tr("Dr. Nitu reassuring a relaxed patient", "मरीज को आश्वस्त करतीं डॉ. नीतू")}
+                alt={tr("Dr. Sankalp reassuring a relaxed patient", "मरीज को आश्वस्त करतीं डॉ. नीतू")}
                 className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-105"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent pointer-events-none" />
@@ -595,7 +595,7 @@ async function HomeContent() {
       </section>
 
       {/* ========================================================
-          7. MEET DR. Nitu (OFFSET STAGE & CORAL STAMP)
+          7. MEET DR. Sankalp (OFFSET STAGE & CORAL STAMP)
           ======================================================== */}
       <section className="bg-[#f7f5f0] py-20 sm:py-28">
         <div className="mx-auto max-w-7xl px-6 sm:px-10">
@@ -605,7 +605,7 @@ async function HomeContent() {
               <div className="relative z-10 overflow-hidden rounded-2xl bg-white shadow-2xl">
                 <img
                   src={ASSETS.doctorPortrait}
-                  alt={tr("Dr. Nitu Rajpoot, BDS in her clinic", "अपने क्लिनिक में डॉ. नीतू राजपूत, बीडीएस")}
+                  alt={tr("Dr. Sankalp Sharma, BDS in her clinic", "अपने क्लिनिक में डॉ. नीतू राजपूत, बीडीएस")}
                   className="aspect-[4/5] w-full object-cover object-top"
                 />
               </div>
@@ -622,14 +622,14 @@ async function HomeContent() {
 
             <div className="space-y-6">
               <p className="text-[0.72rem] font-bold uppercase tracking-[0.12em] text-[#1b535d]">
-                {tr("Meet Dr. Nitu Rajpoot, BDS", "डॉ. नीतू राजपूत (BDS) से मिलें")}
+                {tr("Meet Dr. Sankalp Sharma, BDS", "डॉ. नीतू राजपूत (BDS) से मिलें")}
               </p>
               <h2 className="font-['Instrument_Serif',serif] text-4xl sm:text-5xl font-normal tracking-tight text-slate-900 leading-[1.05]">
                 {tr("The reassurance of seeing someone who knows you.", "एक ऐसे डॉक्टर का भरोसा जो आपकी जरूरतों को समझते हैं।")}
               </h2>
               <p className="text-sm sm:text-base leading-relaxed text-slate-600">
                 {tr(
-                  "As the clinic’s founder and only dentist, Dr. Nitu is there for the initial conversation, every treatment, and all the small decisions in between.",
+                  "As the clinic’s founder and only dentist, Dr. Sankalp is there for the initial conversation, every treatment, and all the small decisions in between.",
                   "क्लिनिक की संस्थापक और मुख्य दंत चिकित्सक के रूप में, डॉ. नीतू पहले परामर्श से लेकर हर उपचार और देखभाल के हर चरण में स्वयं आपके साथ रहती हैं।"
                 )}
               </p>
@@ -641,7 +641,7 @@ async function HomeContent() {
                   href="/about"
                   className="inline-flex items-center gap-2 rounded-full bg-[#1b535d] px-7 py-3.5 text-xs sm:text-sm font-bold text-white shadow-md hover:bg-[#14424a] hover:-translate-y-0.5 transition-all"
                 >
-                  <span>{tr("Meet Dr. Nitu", "डॉ. नीतू के बारे में जानें")}</span>
+                  <span>{tr("Meet Dr. Sankalp", "डॉ. नीतू के बारे में जानें")}</span>
                   <ArrowRight className="size-4" />
                 </Link>
               </div>
@@ -694,7 +694,7 @@ async function HomeContent() {
             <div className="relative z-10 overflow-hidden rounded-2xl bg-white shadow-2xl">
               <img
                 src={ASSETS.treatmentCare}
-                alt={tr("Dr. Nitu explaining treatment plan to patient", "मरीज को उपचार योजना समझातीं डॉ. नीतू")}
+                alt={tr("Dr. Sankalp explaining treatment plan to patient", "मरीज को उपचार योजना समझातीं डॉ. नीतू")}
                 className="aspect-[4/3] w-full object-cover"
               />
             </div>
@@ -726,7 +726,7 @@ async function HomeContent() {
               },
               {
                 src: ASSETS.smileMoment,
-                alt: tr("Dr. Nitu sharing mirror with a smiling patient", "मुस्कुराते हुए मरीज के साथ डॉ. नीतू"),
+                alt: tr("Dr. Sankalp sharing mirror with a smiling patient", "मुस्कुराते हुए मरीज के साथ डॉ. नीतू"),
                 caption: tr("Results worth smiling about", "परिणाम जो चेहरे पर मुस्कान लाएं"),
               },
               {

@@ -47,7 +47,7 @@ const DEFAULT_CONFIG: ClinicScheduleConfig = {
   weeklyOffScope: "BOTH",
   allowEmergencyOverride: true,
   emergencyNote:
-    "Emergency Dental & Tele-Consultation slots are open by Dr. Nitu Rajpoot.",
+    "Emergency Dental & Tele-Consultation slots are open by Dr. Sankalp Sharma.",
   closedDates: [],
 };
 

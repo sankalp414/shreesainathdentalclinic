@@ -175,7 +175,7 @@ async function BlogDetailContent({
                 Have questions about {post.category}?
               </h3>
               <p className="text-xs text-blue-100 mt-1">
-                Book an in-clinic or video consultation with Dr. Nitu, BDS.
+                Book an in-clinic or video consultation with Dr. Sankalp, BDS.
               </p>
             </div>
             <Link

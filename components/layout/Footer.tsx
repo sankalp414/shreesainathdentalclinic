@@ -62,10 +62,10 @@ export function Footer({
 
   const displayAddress =
     address ||
-    "Shop no 7, Om Plaza, Bajrang Chowk, Rajkishore Nagar, Bilaspur, Chhattisgarh 495006";
+    "";
 
-  const displayPhone = phone || "+91 6261474753";
-  const displayEmail = email || "Shreesainathdentalclinic.@gmail.com";
+  const displayPhone = phone || "+91 123456789";
+  const displayEmail = email || "abc.@gmail.com";
 
   // Priority: 1. Live Doctor Dashboard Server Action -> 2. Passed Prop -> 3. Fallback
   const displayHours =
@@ -76,7 +76,7 @@ export function Footer({
       : "Mon – Sat: 10:00 AM – 08:00 PM");
 
   const exactMapLocation =
-    "Shree Sainath Dental Clinic, Om Plaza, Bajrang Chowk, Rajkishore Nagar, Bilaspur, Chhattisgarh 495006";
+    "";
   const mapUrl = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(
     exactMapLocation
   )}`;
@@ -208,7 +208,7 @@ export function Footer({
                   {displayClinicName}
                 </span>
                 <span className="text-[11px] text-emerald-300 font-medium">
-                  Dr. Nitu Rajpoot, BDS
+                  Dr. Sankalp Sharma, BDS
                 </span>
               </div>
             </Link>

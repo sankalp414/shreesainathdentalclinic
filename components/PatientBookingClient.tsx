@@ -190,7 +190,7 @@ export default function PatientBookingClient() {
               )}
             </h1>
             <p className="text-sm text-slate-500 mt-0.5">
-              {tr("Dr. Nitu Rajpoot, BDS", "डॉ. नीतू राजपूत, बीडीएस")} •{" "}
+              {tr("Dr. Sankalp Sharma, BDS", "डॉ. नीतू राजपूत, बीडीएस")} •{" "}
               {availability?.scheduleSummary
                 ? tr(
                     `Hours: ${availability.scheduleSummary.startTime} – ${availability.scheduleSummary.endTime} (Lunch: ${availability.scheduleSummary.lunchStart} – ${availability.scheduleSummary.lunchEnd})`,
@@ -268,7 +268,7 @@ export default function PatientBookingClient() {
                         "वर्तमान में डॉक्टर द्वारा रोका गया है"
                       )
                     : tr(
-                        "1-on-1 Video Call with Dr. Nitu • ₹700",
+                        "1-on-1 Video Call with Dr. Sankalp • ₹700",
                         "डॉ. नीतू के साथ 1-ऑन-1 वीडियो कॉल • ₹700"
                       )}
                 </div>

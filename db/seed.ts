@@ -35,13 +35,13 @@ async function seed() {
     .values({
       clerkId: "clerk_seed_principal_doctor",
       email: "dr.deshmukh@shreesainathdental.in",
-      fullName: "Dr. Nitu Rajpoot, BDS",
+      fullName: "Dr. Sankalp Sharma, BDS",
       phone: "+91 98260 12345",
       role: "DOCTOR",
     })
     .onConflictDoUpdate({
       target: users.email,
-      set: { fullName: "Dr. Nitu Rajpoot, BDS" },
+      set: { fullName: "Dr. Sankalp Sharma, BDS" },
     })
     .returning();
 

@@ -48,8 +48,8 @@ export async function sendBookingWhatsAppConfirmation({
   const isVideo = appointmentType === "VIDEO_CONSULTATION";
 
   const messageBody = isVideo
-    ? `🦷 *Shree Sainath Dental Clinic — Video Consultation Confirmed*\n\nHello *${patientName}*,\nYour online video consultation with *Dr. Nitu Rajpoot, BDS* is confirmed!\n\n📋 *Booking Ref:* ${bookingReference}\n📅 *Date:* ${appointmentDateLabel}\n⏰ *Time Slot:* ${slotTime}\n🎥 *Google Meet Link:* ${meetLink}\n\nPlease click the Google Meet link 5 minutes before your scheduled slot.`
-    : `🦷 *Shree Sainath Dental Clinic — Appointment Confirmed*\n\nHello *${patientName}*,\nYour In-Clinic dental visit with *Dr. Nitu Rajpoot, BDS* is confirmed!\n\n📋 *Booking Ref:* ${bookingReference}\n📅 *Date:* ${appointmentDateLabel}\n⏰ *Time Slot:* ${slotTime}\n📍 *Location:* Shree Sainath Dental Clinic\n\nPlease arrive 10 minutes prior to your appointment.`;
+    ? `🦷 *Shree Sainath Dental Clinic — Video Consultation Confirmed*\n\nHello *${patientName}*,\nYour online video consultation with *Dr. Sankalp Sharma, BDS* is confirmed!\n\n📋 *Booking Ref:* ${bookingReference}\n📅 *Date:* ${appointmentDateLabel}\n⏰ *Time Slot:* ${slotTime}\n🎥 *Google Meet Link:* ${meetLink}\n\nPlease click the Google Meet link 5 minutes before your scheduled slot.`
+    : `🦷 *Shree Sainath Dental Clinic — Appointment Confirmed*\n\nHello *${patientName}*,\nYour In-Clinic dental visit with *Dr. Sankalp Sharma, BDS* is confirmed!\n\n📋 *Booking Ref:* ${bookingReference}\n📅 *Date:* ${appointmentDateLabel}\n⏰ *Time Slot:* ${slotTime}\n📍 *Location:* Shree Sainath Dental Clinic\n\nPlease arrive 10 minutes prior to your appointment.`;
 
   const whatsappToken = process.env.WHATSAPP_ACCESS_TOKEN;
   const phoneId = process.env.WHATSAPP_PHONE_NUMBER_ID;

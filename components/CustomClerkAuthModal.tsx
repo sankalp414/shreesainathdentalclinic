@@ -495,7 +495,7 @@ export default function CustomClerkAuthModal({
                   )}
                 </span>
                 <h3 className="text-2xl font-extrabold leading-tight">
-                  {tr("Dr. Nitu Rajpoot, BDS", "डॉ. नीतू राजपूत, बीडीएस")}
+                  {tr("Dr. Sankalp Sharma, BDS", "डॉ. नीतू राजपूत, बीडीएस")}
                 </h3>
                 <p className="text-xs text-blue-100">
                   {tr(

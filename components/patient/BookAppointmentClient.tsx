@@ -262,7 +262,7 @@ export default function BookAppointmentClient() {
           </h1>
           <p className="mt-1 text-sm text-brand-text/75">
             Choose between an in-person clinic visit or an encrypted online video
-            consultation with Dr. Nitu Rajpoot.
+            consultation with Dr. Sankalp Sharma.
           </p>
 
           <div className="mt-6 grid gap-5 md:grid-cols-2">
@@ -314,7 +314,7 @@ export default function BookAppointmentClient() {
                 Video Consultation
               </h2>
               <ul className="mt-2 space-y-1 text-xs text-brand-text/80">
-                <li>• Consult Dr. Nitu Rajpoot live from home</li>
+                <li>• Consult Dr. Sankalp Sharma live from home</li>
                 <li>• Instant confirmation upon verified Razorpay payment</li>
                 <li>• Private virtual waiting room + digital prescription</li>
               </ul>

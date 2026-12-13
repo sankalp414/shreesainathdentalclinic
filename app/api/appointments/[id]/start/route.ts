@@ -71,7 +71,7 @@ export async function POST(
       await sendNotification({
         userId: patient.userId,
         title: "Consultation Started",
-        body: `Dr. Nitu Rajpoot has started your consultation (${updated.bookingReference}).`,
+        body: `Dr. Sankalp Sharma has started your consultation (${updated.bookingReference}).`,
         type: "CONSULTATION_STARTED",
         linkUrl:
           updated.appointmentType === "VIDEO"

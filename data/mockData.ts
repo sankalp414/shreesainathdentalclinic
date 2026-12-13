@@ -1116,7 +1116,7 @@ export const INITIAL_BEFORE_AFTER_CASES: BeforeAfterCase[] = [
     procedureName: '3D Clear Aligner Digital Orthodontics',
     serviceId: 'srv-invisalign',
     doctorName: 'Dr. Sarah Mitchell, DDS, FAGD',
-    patientLabel: 'Nitu V., 24 yrs',
+    patientLabel: 'Sankalp V., 24 yrs',
     duration: '7 Months / Clear Aligners',
     beforeImage: 'https://images.unsplash.com/photo-1571772996211-2f02c9727629?auto=format&fit=crop&q=80&w=800',
     afterImage: 'https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?auto=format&fit=crop&q=80&w=800',

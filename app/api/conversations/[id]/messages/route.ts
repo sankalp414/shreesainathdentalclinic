@@ -164,7 +164,7 @@ export async function POST(
       if (patient) {
         await sendNotification({
           userId: patient.userId,
-          title: "New Message from Dr. Nitu Rajpoot",
+          title: "New Message from Dr. Sankalp Sharma",
           body: message.slice(0, 100),
           type: "NEW_CHAT_MESSAGE",
           linkUrl: `/patient/chat?conversationId=${id}`,

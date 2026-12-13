@@ -223,7 +223,7 @@ export default function DoctorCMSClient({
     execEditorCommand(
       "insertHTML",
       `<blockquote><strong>${tr(
-        "Clinical Tip from Dr. Nitu:",
+        "Clinical Tip from Dr. Sankalp:",
         "डॉ. नीतू का क्लिनिकल सुझाव:"
       )}</strong> ${tr(
         "Add your key takeaway or post-care instruction here.",

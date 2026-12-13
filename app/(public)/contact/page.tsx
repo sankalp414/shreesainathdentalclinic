@@ -53,12 +53,12 @@ async function ContactContent() {
 
   // Full descriptive address displayed in the page text
   const address = tr(
-    "Shop no7 om plaza ,bajrang chowk, Rajkishore nager (Near hanuman mandir Between SBI ATM and ICICI Bank ATM Front of palika vavsaik parisar complex, Bilaspur, Chhattisgarh 495006",
-    "शॉप नं. 7, ओम प्लाजा, बजरंग चौक, राजकिशोर नगर (हनुमान मंदिर के पास, SBI ATM और ICICI बैंक ATM के बीच, पालिका व्यावसायिक परिसर कॉम्प्लेक्स के सामने), बिलासपुर, छत्तीसगढ़ 495006"
+    "",
+    ""
   );
 
-  const phone = settings?.phone ?? "+91 98260 12345";
-  const email = "Shreesainathdentalclinic@gmail.com";
+  const phone = settings?.phone ?? "+91123456789";
+  const email = "abc@gmail.com";
 
   // Automatically synced with the exact operating hours set in Doctor Dashboard
   const workingHours = scheduleConfig
@@ -74,7 +74,7 @@ async function ContactContent() {
 
   // Clean landmark query so Google Maps pins the exact Rajkishore Nagar, Bilaspur location
   const exactMapLocation =
-    "Shree Sainath Dental Clinic, Om Plaza, Bajrang Chowk, Rajkishore Nagar, Bilaspur, Chhattisgarh 495006";
+    "";
   const mapSearchQuery = encodeURIComponent(exactMapLocation);
   const googleMapsEmbedUrl = `https://maps.google.com/maps?q=${mapSearchQuery}&t=&z=17&ie=UTF8&iwloc=&output=embed`;
 
@@ -183,7 +183,7 @@ async function ContactContent() {
           <div className="group relative aspect-[16/10] overflow-hidden rounded-3xl bg-stone-200 shadow-lg border border-stone-200/80">
             <img
               src={comfort.src}
-              alt={tr("Dr. Nitu welcoming a patient", "मरीज का स्वागत करतीं डॉ. नीतू")}
+              alt={tr("Dr. Sankalp welcoming a patient", "मरीज का स्वागत करतीं डॉ. नीतू")}
               className="w-full h-full object-cover transition-transform duration-700 ease-out group-hover:scale-105"
             />
             <div className="absolute inset-0 bg-gradient-to-t from-slate-950/95 via-slate-950/40 via-30% to-transparent to-65%" />

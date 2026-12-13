@@ -131,7 +131,7 @@ export default function DoctorDashboardTabsClient({
               <span>{tr("Doctor Command Center", "डॉक्टर कमांड सेंटर")}</span>
             </div>
             <h1 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-              {tr("Dr. Nitu Rajpoot, BDS", "डॉ. नीतू राजपूत, बीडीएस")}
+              {tr("Dr. Sankalp Sharma, BDS", "डॉ. नीतू राजपूत, बीडीएस")}
             </h1>
             <p className="text-xs text-slate-500">
               {tr("24-Hr Operating Schedule:", "क्लिनिक संचालन समय:")}{" "}

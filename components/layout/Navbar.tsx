@@ -54,7 +54,7 @@ export default function Navbar() {
                   {tr("Shree Sainath Dental Clinic", "श्री साईनाथ डेंटल क्लिनिक")}
                 </span>
                 <span className="text-[10px] sm:text-[11px] font-medium text-white/60 leading-tight">
-                  {tr("Dr. Nitu Rajpoot, BDS", "डॉ. नीतू राजपूत, बीडीएस")}
+                  {tr("Dr. Sankalp Sharma, BDS", "डॉ. नीतू राजपूत, बीडीएस")}
                 </span>
               </div>
             </Link>

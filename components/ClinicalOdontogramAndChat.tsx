@@ -230,7 +230,7 @@ export function InteractiveOdontogram({
           <h3 className="text-xl font-extrabold text-slate-900 mt-0.5">
             {editable
               ? "Doctor Odontogram Editor & Tooth Diagnosis"
-              : "My Digital Odontogram (Given by Dr. Nitu Rajpoot)"}
+              : "My Digital Odontogram (Given by Dr. Sankalp Sharma)"}
           </h3>
         </div>
 
@@ -315,7 +315,7 @@ export function InteractiveOdontogram({
             </div>
           ) : (
             <p className="text-xs text-slate-600">
-              Click any tooth above to view Dr. Nitu&apos;s specific clinical notes and restoration records.
+              Click any tooth above to view Dr. Sankalp&apos;s specific clinical notes and restoration records.
             </p>
           )}
         </div>

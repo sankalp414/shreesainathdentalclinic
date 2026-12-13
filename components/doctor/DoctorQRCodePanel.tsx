@@ -104,7 +104,7 @@ export default function DoctorQRCodePanel() {
               "क्लिनिक चेक-इन QR"
             )}" onload="window.print();window.close()" />
             <div class="footer">${tr(
-              "Dr. Nitu Rajpoot, BDS",
+              "Dr. Sankalp Sharma, BDS",
               "डॉ. नीतू राजपूत, बीडीएस"
             )}</div>
           </div>

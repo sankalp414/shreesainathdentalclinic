@@ -120,7 +120,7 @@ export default function VideoConsultationRoomPage() {
             Encrypted Telemedicine Suite
           </span>
           <h1 className="text-xl font-bold">
-            Consultation with Dr. Nitu Rajpoot, BDS
+            Consultation with Dr. Sankalp Sharma, BDS
           </h1>
         </div>
         <div className="flex items-center gap-3 text-xs">

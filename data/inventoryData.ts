@@ -15,7 +15,7 @@ export const INITIAL_SUPPLIERS: SupplierInfo[] = [
   {
     id: 'sup-dentsply',
     name: 'Dentsply Sirona Dental Supplies',
-    contactPerson: 'Nitu Rajpoot',
+    contactPerson: 'Sankalp Sharma',
     phone: '+91 98112 33221',
     email: 'india.orders@dentsplysirona.com',
     address: 'DLF Cyber City, Tower B, Level 6, Gurugram, Haryana 122002',

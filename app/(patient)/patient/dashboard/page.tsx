@@ -157,7 +157,7 @@
 //               Welcome back, {fullName}
 //             </h1>
 //             <p className="text-xs sm:text-sm text-blue-100 max-w-2xl">
-//               Inspect your interactive 32-Tooth Digital Odontogram, join Google Meet video consultations, view prescriptions, and chat directly with Dr. Nitu Rajpoot.
+//               Inspect your interactive 32-Tooth Digital Odontogram, join Google Meet video consultations, view prescriptions, and chat directly with Dr. Sankalp Sharma.
 //             </p>
 //           </div>
 
@@ -306,7 +306,7 @@
 //             {pastAppointments.length === 0 ? (
 //               <div className="p-8 rounded-2xl bg-slate-50 border border-dashed border-slate-200 text-center">
 //                 <p className="text-xs text-slate-500">
-//                   Completed treatments and Dr. Nitu&apos;s digital prescriptions will appear here.
+//                   Completed treatments and Dr. Sankalp&apos;s digital prescriptions will appear here.
 //                 </p>
 //               </div>
 //             ) : (
@@ -354,7 +354,7 @@
 //                       {apt.prescriptionNotes ? (
 //                         <div className="p-3.5 rounded-xl bg-white border border-blue-200 text-xs text-slate-700 shadow-2xs">
 //                           <span className="font-extrabold text-blue-600 block mb-1">
-//                             💊 Dr. Nitu&apos;s Prescription &amp; Post-Op Notes:
+//                             💊 Dr. Sankalp&apos;s Prescription &amp; Post-Op Notes:
 //                           </span>
 //                           {apt.prescriptionNotes}
 //                         </div>
@@ -384,7 +384,7 @@
 //           patientId={patientProfile.id}
 //           currentUserRole="PATIENT"
 //           currentUserName={fullName}
-//           title="Direct Clinical Chat with Dr. Nitu Rajpoot, BDS"
+//           title="Direct Clinical Chat with Dr. Sankalp Sharma, BDS"
 //         />
 //       </div>
 //     </div>
@@ -880,7 +880,7 @@ async function PatientDashboardContent() {
                       </p>
                       <p className="text-xs text-slate-500 max-w-sm mx-auto">
                         {tr(
-                          "Book a dental consultation with Dr. Nitu Rajpoot either in-clinic or through online video consultation.",
+                          "Book a dental consultation with Dr. Sankalp Sharma either in-clinic or through online video consultation.",
                           "डॉ. नीतू राजपूत के साथ क्लिनिक में या ऑनलाइन वीडियो परामर्श के माध्यम से डेंटल अपॉइंटमेंट बुक करें।"
                         )}
                       </p>
@@ -1174,7 +1174,7 @@ async function PatientDashboardContent() {
                       </div>
                       <span>
                         {tr(
-                          "View Dr. Nitu's updated 32-Tooth Digital Odontogram",
+                          "View Dr. Sankalp's updated 32-Tooth Digital Odontogram",
                           "डॉ. नीतू द्वारा अपडेट किया गया 32-दांत डिजिटल ओडोंटोग्राम देखें"
                         )}
                       </span>
@@ -1204,7 +1204,7 @@ async function PatientDashboardContent() {
                     </div>
                     <div>
                       <h4 className="text-sm font-extrabold leading-tight">
-                        {tr("Dr. Nitu Rajpoot, BDS", "डॉ. नीतू राजपूत, बीडीएस")}
+                        {tr("Dr. Sankalp Sharma, BDS", "डॉ. नीतू राजपूत, बीडीएस")}
                       </h4>
                       <p className="text-[11px] text-blue-100">
                         {tr(
@@ -1271,7 +1271,7 @@ async function PatientDashboardContent() {
                 </h2>
                 <p className="text-xs text-slate-500">
                   {tr(
-                    "Direct encrypted line with Dr. Nitu Rajpoot, BDS for follow-ups and care inquiries.",
+                    "Direct encrypted line with Dr. Sankalp Sharma, BDS for follow-ups and care inquiries.",
                     "फॉलो-अप और देखभाल संबंधी पूछताछ के लिए डॉ. नीतू राजपूत, बीडीएस के साथ सीधा संवाद।"
                   )}
                 </p>
@@ -1282,7 +1282,7 @@ async function PatientDashboardContent() {
                 currentUserRole="PATIENT"
                 currentUserName={fullName}
                 title={tr(
-                  "Direct Clinical Chat with Dr. Nitu Rajpoot, BDS",
+                  "Direct Clinical Chat with Dr. Sankalp Sharma, BDS",
                   "डॉ. नीतू राजपूत, बीडीएस के साथ डायरेक्ट क्लिनिकल चैट"
                 )}
               />
@@ -1326,7 +1326,7 @@ async function PatientDashboardContent() {
                   </p>
                   <p className="text-[11px] text-slate-400">
                     {tr(
-                      "When Dr. Nitu completes your appointments and records prescriptions, they will be archived here.",
+                      "When Dr. Sankalp completes your appointments and records prescriptions, they will be archived here.",
                       "जब डॉ. नीतू आपके अपॉइंटमेंट पूरे करेंगी और प्रिस्क्रिप्शन दर्ज करेंगी, तो वे यहाँ दिखाई देंगे।"
                     )}
                   </p>

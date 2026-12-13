@@ -21,7 +21,7 @@ export async function ensureDatabaseSchema() {
         weekly_off_days JSONB NOT NULL DEFAULT '[0]'::jsonb,
         weekly_off_scope TEXT NOT NULL DEFAULT 'BOTH',
         allow_emergency_override BOOLEAN NOT NULL DEFAULT TRUE,
-        emergency_note TEXT NOT NULL DEFAULT 'Emergency Dental & Tele-Consultation slots are open by Dr. Nitu Rajpoot.',
+        emergency_note TEXT NOT NULL DEFAULT 'Emergency Dental & Tele-Consultation slots are open by Dr. Sankalp Sharma.',
         closed_dates JSONB NOT NULL DEFAULT '[]'::jsonb,
         updated_at TIMESTAMP NOT NULL DEFAULT NOW()
       );
@@ -39,7 +39,7 @@ export async function ensureDatabaseSchema() {
       ADD COLUMN IF NOT EXISTS weekly_off_days JSONB NOT NULL DEFAULT '[0]'::jsonb,
       ADD COLUMN IF NOT EXISTS weekly_off_scope TEXT NOT NULL DEFAULT 'BOTH',
       ADD COLUMN IF NOT EXISTS allow_emergency_override BOOLEAN NOT NULL DEFAULT TRUE,
-      ADD COLUMN IF NOT EXISTS emergency_note TEXT NOT NULL DEFAULT 'Emergency Dental & Tele-Consultation slots are open by Dr. Nitu Rajpoot.',
+      ADD COLUMN IF NOT EXISTS emergency_note TEXT NOT NULL DEFAULT 'Emergency Dental & Tele-Consultation slots are open by Dr. Sankalp Sharma.',
       ADD COLUMN IF NOT EXISTS closed_dates JSONB NOT NULL DEFAULT '[]'::jsonb,
       ADD COLUMN IF NOT EXISTS updated_at TIMESTAMP NOT NULL DEFAULT NOW();
     `);
@@ -115,7 +115,7 @@ export async function ensureDatabaseSchema() {
         content TEXT NOT NULL,
         cover_image TEXT,
         category TEXT NOT NULL DEFAULT 'Endodontics & RCT',
-        author_name TEXT NOT NULL DEFAULT 'Dr. Nitu Rajpoot, BDS',
+        author_name TEXT NOT NULL DEFAULT 'Dr. Sankalp Sharma, BDS',
         read_time TEXT NOT NULL DEFAULT '4 Min Read',
         is_published BOOLEAN NOT NULL DEFAULT TRUE,
         created_at TIMESTAMP NOT NULL DEFAULT NOW(),

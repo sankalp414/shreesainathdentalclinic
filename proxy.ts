@@ -4,7 +4,7 @@ import { NextResponse } from "next/server";
 const isProtectedPatientRoute = createRouteMatcher(["/patient(.*)"]);
 const isProtectedDoctorRoute = createRouteMatcher(["/doctor(.*)"]);
 
-// Add Dr. Nitu's actual Clerk login email(s) here:
+// Add Dr. Sankalp's actual Clerk login email(s) here:
 const ALLOWED_DOCTOR_EMAILS = [
   "dr.ananya@shreesainathdental.com",
   // Add your own testing email here if you want to access Doctor Dashboard with your account

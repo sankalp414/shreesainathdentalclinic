@@ -40,7 +40,7 @@ export default function AboutPage() {
         {/* Full-bleed high-res background photography */}
         <img
           src={abouthero.src}
-          alt={tr("Dr. Nitu Rajpoot at Shree Sainath Dental Clinic", "श्री साईनाथ डेंटल क्लिनिक में डॉ. नीतू राजपूत")}
+          alt={tr("Dr. Sankalp Sharma at Shree Sainath Dental Clinic", "श्री साईनाथ डेंटल क्लिनिक में डॉ. नीतू राजपूत")}
           className="absolute inset-0 h-full w-full object-cover object-[center_30%]"
         />
 
@@ -68,7 +68,7 @@ export default function AboutPage() {
 
             <p className="max-w-2xl text-base sm:text-lg text-white/85 leading-relaxed font-light">
               {tr(
-                "Continuity changes everything. Dr. Nitu Rajpoot takes the time to know you, understand your history, and provide unhurried, microscopic dental care built around trust and clinical precision.",
+                "Continuity changes everything. Dr. Sankalp Sharma takes the time to know you, understand your history, and provide unhurried, microscopic dental care built around trust and clinical precision.",
                 "निरंतरता सब कुछ बदल देती है। डॉ. नीतू राजपूत आपको जानने, आपके दंत इतिहास को समझने और विश्वास व सटीकता पर आधारित बिना किसी जल्दबाजी के आधुनिक दंत चिकित्सा प्रदान करने के लिए पूरा समय देती हैं।"
               )}
             </p>
@@ -104,7 +104,7 @@ export default function AboutPage() {
         <div className="grid items-center gap-10 rounded-2xl border-l-8 border-[#e76f51] bg-[#f0f4f4] p-8 sm:p-12 lg:grid-cols-[0.9fr_1.1fr] lg:p-16 shadow-sm">
           <div>
             <p className="text-xs font-bold uppercase tracking-widest text-[#e76f51]">
-              {tr("Dr. Nitu Rajpoot, BDS", "डॉ. नीतू राजपूत, बीडीएस")}
+              {tr("Dr. Sankalp Sharma, BDS", "डॉ. नीतू राजपूत, बीडीएस")}
             </p>
             <h2 className="mt-4 font-serif text-3xl sm:text-5xl font-normal leading-tight text-[#0c2a2a]">
               {tr("Clinical precision, with a deeply human touch.", "आत्मीय संवेदनशीलता के साथ सटीक दंत चिकित्सा।")}
@@ -113,7 +113,7 @@ export default function AboutPage() {
           <div className="space-y-5 text-base sm:text-lg leading-relaxed text-[#4a5e5e]">
             <p>
               {tr(
-                "Dr. Nitu founded Shree Sainath Dental Clinic to create the kind of clinic she would choose for her own family: calm, honest, unhurried, and grounded in conservative, world-class dentistry.",
+                "Dr. Sankalp founded Shree Sainath Dental Clinic to create the kind of clinic she would choose for her own family: calm, honest, unhurried, and grounded in conservative, world-class dentistry.",
                 "डॉ. नीतू ने श्री साईनाथ डेंटल क्लिनिक की स्थापना एक ऐसे क्लिनिक के रूप में की जिसे वे अपने स्वयं के परिवार के लिए चुनतीं: शांत, ईमानदार, बिना किसी जल्दबाजी के, और विश्वस्तरीय दंत चिकित्सा पर आधारित।"
               )}
             </p>
@@ -128,7 +128,7 @@ export default function AboutPage() {
                 href="/contact"
                 className="inline-flex items-center gap-2 font-bold text-[#0c2a2a] hover:text-[#e76f51] transition-colors group"
               >
-                {tr("Ask Dr. Nitu a question", "डॉ. नीतू से सवाल पूछें")}
+                {tr("Ask Dr. Sankalp a question", "डॉ. नीतू से सवाल पूछें")}
                 <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
               </Link>
             </div>
@@ -148,7 +148,7 @@ export default function AboutPage() {
                 <img
                   src={explainedcare.src}
                   
-                  alt={tr("Dr. Nitu explaining a dental model to a patient", "मरीज को डेंटल मॉडल समझातीं डॉ. नीतू")}
+                  alt={tr("Dr. Sankalp explaining a dental model to a patient", "मरीज को डेंटल मॉडल समझातीं डॉ. नीतू")}
                   className="aspect-[4/3] w-full object-cover transition-transform duration-500 group-hover:scale-105"
                 />
               </div>
@@ -373,7 +373,7 @@ export default function AboutPage() {
               <div className="mt-8 flex items-center justify-between border-t border-gray-200 pt-6">
                 <div>
                   <p className="font-serif text-xl font-normal text-[#0c2a2a]">
-                    {tr("Dr. Nitu Rajpoot", "डॉ. नीतू राजपूत")}
+                    {tr("Dr. Sankalp Sharma", "डॉ. नीतू राजपूत")}
                   </p>
                   <p className="text-xs uppercase tracking-wider text-[#4a5e5e]">
                     {tr("Your dentist, at every visit", "हर विजिट पर आपकी डेंटिस्ट")}
@@ -394,7 +394,7 @@ export default function AboutPage() {
                 <div className="relative overflow-hidden rounded-2xl shadow-xl">
                   <img
                     src={welcome.src}
-                    alt={tr("Dr. Nitu warmly welcoming a patient", "मरीज का गर्मजोशी से स्वागत करतीं डॉ. नीतू")}
+                    alt={tr("Dr. Sankalp warmly welcoming a patient", "मरीज का गर्मजोशी से स्वागत करतीं डॉ. नीतू")}
                     className="aspect-[4/3] sm:aspect-[3/4] w-full object-cover"
                   />
                   {/* Frosted Plaque */}

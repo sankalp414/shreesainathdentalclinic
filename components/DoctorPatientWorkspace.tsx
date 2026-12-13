@@ -397,7 +397,7 @@ export default function DoctorPatientWorkspace({
               <ClinicalChatBox
                 patientId={String(selectedPatient.id)}
                 currentUserRole="DOCTOR"
-                currentUserName={tr("Dr. Nitu Rajpoot, BDS", "डॉ. नीतू राजपूत, बीडीएस")}
+                currentUserName={tr("Dr. Sankalp Sharma, BDS", "डॉ. नीतू राजपूत, बीडीएस")}
                 title={tr(
                   `Direct Clinical Chat with ${selectedPatient.fullName} (${selectedPatient.patientCode})`,
                   `${selectedPatient.fullName} (${selectedPatient.patientCode}) के साथ डायरेक्ट क्लिनिकल चैट`

@@ -538,7 +538,7 @@ export const blogs = pgTable("blogs", {
   coverImage: text("cover_image"),
   excerpt: text("excerpt").notNull().default(""),
   content: text("content").notNull(),
-  authorName: text("author_name").notNull().default("Dr. Nitu Rajpoot, BDS"),
+  authorName: text("author_name").notNull().default("Dr. Sankalp Sharma, BDS"),
   isPublished: boolean("is_published").notNull().default(true),
   createdAt: timestamp("created_at").defaultNow(),
 });

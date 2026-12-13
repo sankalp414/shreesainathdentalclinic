@@ -26,7 +26,7 @@ async function ensureBlogsTable() {
       cover_image TEXT,
       excerpt TEXT NOT NULL DEFAULT '',
       content TEXT NOT NULL,
-      author_name TEXT NOT NULL DEFAULT 'Dr. Nitu Rajpoot, BDS',
+      author_name TEXT NOT NULL DEFAULT 'Dr. Sankalp Sharma, BDS',
       is_published BOOLEAN NOT NULL DEFAULT true,
       created_at TIMESTAMP WITH TIME ZONE DEFAULT CURRENT_TIMESTAMP
     );
@@ -48,7 +48,7 @@ function mapBlogRow(row: any) {
       "https://images.unsplash.com/photo-1606811841689-23dfddce3e95?auto=format&fit=crop&w=1200&q=80",
     excerpt: row.excerpt || "",
     content: row.content || "",
-    authorName: row.author_name || row.authorName || "Dr. Nitu Rajpoot, BDS",
+    authorName: row.author_name || row.authorName || "Dr. Sankalp Sharma, BDS",
     isPublished:
       row.is_published !== undefined
         ? Boolean(row.is_published)
@@ -108,7 +108,7 @@ export async function saveBlogPost(data: {
     const cleanTitle = data.title.trim();
     const cleanCategory = data.category?.trim() || "Endodontics & RCT";
     const cleanReadTime = data.readTime?.trim() || "4 Min Read";
-    const cleanAuthor = data.authorName?.trim() || "Dr. Nitu Rajpoot, BDS";
+    const cleanAuthor = data.authorName?.trim() || "Dr. Sankalp Sharma, BDS";
     const cleanCover =
       data.coverImage?.trim() ||
       "https://images.unsplash.com/photo-1606811841689-23dfddce3e95?auto=format&fit=crop&w=1200&q=80";
